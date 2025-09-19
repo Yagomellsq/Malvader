@@ -148,7 +148,7 @@ public class FuncionarioController {
         UsuarioEntity usuarioEntity = funcionario.getUsuario();
 
         if (funcionario != null) {
-            Endereco endereco = enderecoDAO.buscarEnderecoUsuario(funcionario.getId());
+            Endereco endereco = enderecoDAO.buscarEnderecoUsuario(usuarioEntity.getId());
 
             return "Nome: " + usuarioEntity.getNome() +
                     "\nCodigo Funcionario: " + funcionario.getCodigoFuncionario() +

@@ -17,6 +17,8 @@ public class ContaCorrenteF extends JPanel {
     public ContaCorrenteF(Frame frame) {
         var contaCorrenteController = new ContaCorrenteController();
         var UserControl = new UsuarioController();
+        var scroll = new JScrollBar();
+        add(scroll);
 
         setLayout(null);
         setSize(900, 1000);

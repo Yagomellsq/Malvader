@@ -20,15 +20,15 @@ public class ContaCorrenteDAO {
     }
 
     public boolean salvar(ContaCorrente contaCorrente) {
-        EntityTransaction transaction = entityManager.getTransaction();
+//        EntityTransaction transaction = entityManager.getTransaction();
         try {
-            transaction.begin();
+            entityManager.getTransaction().begin();
             entityManager.persist(contaCorrente);
-            transaction.commit();
+            entityManager.getTransaction().commit();
             return true;
         } catch (RuntimeException e) {
-            if (transaction.isActive()) {
-                transaction.rollback();
+            if (entityManager.getTransaction().isActive()) {
+                entityManager.getTransaction().rollback();
                 return false;
             }
             throw e; // Re-throw exception

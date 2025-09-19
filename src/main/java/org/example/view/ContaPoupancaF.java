@@ -54,6 +54,8 @@ public class ContaPoupancaF extends JPanel {
     public ContaPoupancaF(Frame frame){
         var UserControl = new UsuarioController();
         ContaPoupancaController contaPoupancaController = new ContaPoupancaController();
+        var scroll = new JScrollBar();
+        add(scroll);
 
         setLayout(null);
         setSize(900, 1000);
